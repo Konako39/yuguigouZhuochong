@@ -1,0 +1,25 @@
+# 依赖
+node_modules/
+
+# 构建产物
+dist/
+build/
+
+# 日志
+*.log
+err.log
+out.log
+npm-debug.log*
+
+# 密钥 / 本地配置（绝对不要提交）
+API.txt
+.env
+.env.*
+*.key
+secrets.json
+pet-data.json
+
+# 系统
+.DS_Store
+Thumbs.db
+desktop.ini

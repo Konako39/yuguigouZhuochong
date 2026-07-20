@@ -1,0 +1,33 @@
+{
+  "name": "cinnamoroll-pet",
+  "version": "1.0.0",
+  "description": "玉桂狗桌面宠物 - 带 AI 智能的可爱伙伴",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron . --dev",
+    "build": "electron-builder --win"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.68.0",
+    "sharp": "^0.35.3"
+  },
+  "devDependencies": {
+    "electron": "^33.2.0",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "com.pet.cinnamoroll",
+    "productName": "玉桂狗桌宠",
+    "files": [
+      "main.js",
+      "preload.js",
+      "src/**/*",
+      "spritesheet.webp"
+    ],
+    "win": {
+      "target": "nsis"
+    }
+  }
+}
